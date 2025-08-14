@@ -1,0 +1,23 @@
+body {
+    background-color: black;
+    color: cyan;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+#jarvis-container {
+    margin-top: 100px;
+}
+input {
+    padding: 10px;
+    background: black;
+    border: 1px solid cyan;
+    color: cyan;
+    width: 300px;
+}
+button {
+    padding: 10px;
+    background: cyan;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
